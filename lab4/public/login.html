@@ -1,103 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login | Excel Tuition Classes</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | Bright Future Tuition</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
-<body class="bg-gray-50 flex flex-col min-h-screen">
-    <!-- Navigation Bar -->
-    <nav class="bg-indigo-700 text-white shadow-lg sticky top-0 z-50">
-        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="process.html" class="text-2xl font-bold flex items-center gap-3 hover:text-indigo-200 transition">
-                <i class="fas fa-book-open text-yellow-400"></i> Excel Tuition
-            </a>
-            <ul class="hidden md:flex space-x-8 items-center font-medium">
-                <li><a href="process.html" class="hover:text-yellow-400 transition pb-1 ">Process</a></li>
-                <li><a href="pricing.html" class="hover:text-yellow-400 transition pb-1 ">Pricing</a></li>
-                <li><a href="feedback.html" class="hover:text-yellow-400 transition pb-1 ">Feedback</a></li>
-                <li><a href="login.html" class="hover:text-yellow-400 transition pb-1 border-b-2 border-yellow-400">Login</a></li>
-                <li><a href="register.html" class="bg-yellow-400 text-indigo-900 px-5 py-2 rounded-full font-bold hover:bg-yellow-300 hover:shadow-md transition transform hover:-translate-y-0.5">Register</a></li>
-            </ul>
-        </div>
-    </nav>
-    
-    <!-- Main Content Area -->
-    <main class="flex-grow flex flex-col items-center justify-center p-6 md:p-12">
+<body>
+<nav class="navbar">
+  <a class="logo" href="index.html">Bright<span>Future</span></a>
+  <ul class="nav-links"><li><a class="" href="index.html">Registration</a></li><li><a class="active" href="login.html">Login</a></li><li><a class="" href="courses.html">Courses</a></li><li><a class="" href="feedback.html">Feedback</a></li><li><a class="" href="pricing.html">Price Details</a></li></ul>
+</nav>
 
-<div class="w-full max-w-md bg-white p-8 md:p-10 rounded-2xl shadow-xl border border-gray-100">
-    <div class="text-center mb-8">
-        <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
-            <i class="fas fa-sign-in-alt"></i>
-        </div>
-        <h2 class="text-3xl font-extrabold text-gray-900">Welcome Back</h2>
-        <p class="text-gray-500 mt-2">Log in to access your dashboard.</p>
-    </div>
-    
-    <form action="#" method="POST" class="space-y-5">
-        <div>
-            <label class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
-            <div class="relative">
-                <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none"><i class="fas fa-envelope text-gray-400"></i></div>
-                <input type="email" class="pl-10 w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition" placeholder="student@example.com" required>
-            </div>
-        </div>
-        
-        <div>
-            <div class="flex justify-between items-center mb-1">
-                <label class="block text-sm font-medium text-gray-700">Password</label>
-                <a href="#" class="text-xs text-indigo-600 hover:underline">Forgot password?</a>
-            </div>
-            <div class="relative">
-                <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none"><i class="fas fa-lock text-gray-400"></i></div>
-                <input type="password" class="pl-10 w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition" placeholder="••••••••" required>
-            </div>
-        </div>
-        
-        <div class="flex items-center">
-            <input type="checkbox" class="h-4 w-4 text-indigo-600 focus:ring-indigo-500 border-gray-300 rounded">
-            <label class="ml-2 block text-sm text-gray-600">Remember me</label>
-        </div>
-        
-        <button type="submit" class="w-full bg-indigo-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-indigo-700 transition shadow-md mt-4 flex justify-center items-center gap-2">
-            <i class="fas fa-sign-in-alt"></i> Login
-        </button>
+<section class="hero">
+  <div class="container"><h1>Welcome Back!</h1><p>Login to access your Bright Future Tuition account.</p></div>
+</section>
+<div class="container">
+  <div class="form-box">
+    <div class="section-title"><h2>Student Login</h2><p>Enter your account details</p></div>
+    <form>
+      <div class="form-group"><label>Email / Phone</label><input type="text" placeholder="Enter email or phone" required></div>
+      <div class="form-group"><label>Password</label><input type="password" placeholder="Enter password" required></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;font-size:14px">
+        <label style="font-weight:400"><input type="checkbox" style="width:auto;margin-right:6px"> Remember me</label>
+        <a href="#" style="color:#2563eb">Forgot password?</a>
+      </div>
+      <button class="btn" type="submit" style="width:100%">Login</button>
     </form>
-    
-    <div class="mt-8 pt-6 border-t border-gray-100 text-center text-sm text-gray-600">
-        Don't have an account? <a href="register.html" class="text-indigo-600 font-bold hover:underline">Register now</a>
-    </div>
+    <p style="text-align:center;margin-top:18px;color:#64748b">New student? <a href="index.html" style="color:#2563eb">Create an account</a></p>
+  </div>
 </div>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-slate-900 text-slate-300 py-10 mt-auto border-t-4 border-indigo-600">
-        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
-            <div class="mb-6 md:mb-0 text-center md:text-left">
-                <h3 class="text-2xl font-bold text-white mb-2"><i class="fas fa-book-open text-indigo-500 mr-2"></i>Excel Tuition</h3>
-                <p class="text-sm">Empowering students for a brighter tomorrow.</p>
-            </div>
-            
-            <div class="flex flex-col items-center md:items-end">
-                <p class="font-semibold text-white mb-3 text-lg">Connect With Us</p>
-                <div class="flex space-x-5">
-                    <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition shadow-md"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-sky-500 hover:text-white transition shadow-md"><i class="fab fa-twitter"></i></a>
-                    <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-pink-600 hover:text-white transition shadow-md"><i class="fab fa-instagram"></i></a>
-                    <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-800 hover:text-white transition shadow-md"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-red-600 hover:text-white transition shadow-md"><i class="fab fa-youtube"></i></a>
-                </div>
-            </div>
-        </div>
-        <div class="text-center text-slate-500 text-sm mt-8 border-t border-slate-800 pt-6">
-            &copy; 2026 Excel Tuition Classes. All rights reserved.
-        </div>
-    </footer>
+<footer class="footer">
+  <div class="footer-inner">
+    <div><h3>Bright Future Tuition</h3><p>Learn today. Grow tomorrow.</p></div>
+    <div><h3>Follow Us</h3>
+      <div class="social">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="copyright">&copy; 2026 Bright Future Tuition. All Rights Reserved.</div>
+</footer>
 </body>
 </html>

@@ -32,3 +32,7 @@ in syntax 1 we have to use explicit return function  whereas not required in 2nd
 const {p1,p2,...rest}=product;
 log(rest);
 ```
+3. sreach- to search any item in json array we use find method it will return NULL on unsuccessfull or object on successfull
+```
+array.find((item)=> item.id===id);
+```
